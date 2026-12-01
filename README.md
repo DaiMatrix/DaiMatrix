@@ -1,5 +1,6 @@
 ## Hello! I'm Dai, Sora or Link!! 24, any pronouns | 14/5/26 my love <3 |
 This is a temporary place holder until I have the energy to make something look good. Check out my strawpage to see my chaotic interest board!! Below are some silly vrchat pics!!
+I usually chill on ponytown with my besties, partner or siblings!! sometimes on the cliff, sometimes in the jjba area near spawn!! come say hi! sorry for bad english!
 
 <img width="1920" height="1080" alt="sis and me" src="https://github.com/user-attachments/assets/88eac7dc-82cf-42d0-b2ed-c7d77d8ec239" />
 <img width="1920" height="1080" alt="VRChat_2026-09-23_16-09-25 769_1920x1080" src="https://github.com/user-attachments/assets/3092cd00-da98-4545-9799-45a10973ec94" />
